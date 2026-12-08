@@ -41,7 +41,7 @@ export default async function DashboardPage() {
               <code>npm run dev</code>.
             </li>
             <li>
-              On Vercel: Project Settings → Environment Variables → add{" "}
+              On Netlify: Site settings → Environment variables → add{" "}
               <code>ADMIN_PASSWORD</code>, then redeploy.
             </li>
             <li>Reload this page and sign in with that password.</li>

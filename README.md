@@ -7,8 +7,10 @@ from CV, GitHub, and LinkedIn).
 
 ## Features
 
-- Hero, about, projects, experience, education, skills, awards, and contact
-  sections.
+- General premium one-page portfolio: sticky identity column, selected work
+  index, about and capabilities, experience, education, awards, and contact.
+- **Light and dark mode**: header toggle, respects `prefers-color-scheme` on
+  first visit, persists the choice in `localStorage`, no flash on load.
 - **Live GitHub data**: the server fetches public repos for
   [graenvao](https://github.com/graenvao) from the GitHub API (cached 1 hour)
   and enriches the curated project cards with language, stars, and last
@@ -51,7 +53,10 @@ npm start
 
 Never commit real values; `.env.local` is gitignored. See `.env.example`.
 
-## Deploy free on Vercel
+## Deploy
+
+Live at https://graenvao.netlify.app/ (Netlify auto-deploys from the GitHub
+repo). Vercel also works:
 
 1. Push this project to a GitHub repository.
 2. Go to [vercel.com](https://vercel.com), sign in with GitHub, and click
