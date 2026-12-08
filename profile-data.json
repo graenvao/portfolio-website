@@ -1,0 +1,193 @@
+{
+  "_notes": [
+    "Phone number from CV intentionally excluded from public portfolio data.",
+    "Private repositories intentionally excluded.",
+    "Date discrepancies to confirm: Duta Bhaskara (CV: Feb 2022-Feb 2023; LinkedIn: Feb 2023-Jan 2024), PPIT Shenyang start (CV: Jan 2026; LinkedIn: Dec 2026, earlier division Dec 2025-Jun 2026). LinkedIn dates used above."
+  ],
+  "awards": [
+    "Gold Medalist, Mathematics Olympiad - OSPN 2024",
+    "Gold Medalist, Mathematics Olympiad - OPINI 2024",
+    "Gold Medalist, Mathematics Olympiad - ISC 2024",
+    "Gold Medalist, Mathematics Olympiad - OSP 2024",
+    "Gold Medalist, Informatics Olympiad - OSPN 2024",
+    "Gold Medalist, English Language Olympiad - OBM 2024",
+    "Silver Medalist, English Language Olympiad - OPI 2024",
+    "DUT-BGI Scholarship, Dalian University of Technology",
+    "Jababeka Scholarship, President University (2025/2026)"
+  ],
+  "compiled": "2026-12-09",
+  "education": [
+    {
+      "degree": "Bachelor of Bioengineering",
+      "notes": [
+        "DUT-BGI Scholarship recipient",
+        "Ranked 8th in Bioengineering major academic performance (per CV)",
+        "EF SET English C1 Advanced, 66/100"
+      ],
+      "period": "Sep 2025 - Jul 2029 (expected)",
+      "place": "Dalian, China",
+      "school": "Dalian University of Technology"
+    },
+    {
+      "degree": "High School Diploma, Mechanical Specialization",
+      "notes": [
+        "Bhaskara Ambassador - Intelligence"
+      ],
+      "period": "Jul 2022 - May 2025",
+      "place": "Malang, Indonesia",
+      "school": "SMAN 8 Malang"
+    }
+  ],
+  "experience": [
+    {
+      "org": "PPI Tiongkok Shenyang",
+      "period": "Dec 2026 - Present",
+      "role": "Social and Cultural Division Member"
+    },
+    {
+      "org": "Rotaract Club of Dalian",
+      "period": "Oct 2026 - Present",
+      "role": "Public Image Chair"
+    },
+    {
+      "org": "SYNK",
+      "period": "Aug 2026 - Oct 2026",
+      "role": "Project Management Intern"
+    },
+    {
+      "org": "SRC Rika",
+      "period": "Jun 2022 - Aug 2025",
+      "role": "Store Operations Assistant"
+    },
+    {
+      "org": "KOPAN (Kelompok Pemuda Anti Narkoba Lowokwaru)",
+      "period": "Aug 2022 - Aug 2024",
+      "role": "Head of Creative and Training Division"
+    },
+    {
+      "org": "Duta Bhaskara",
+      "period": "Feb 2023 - Jan 2024",
+      "role": "Intelligent School Ambassador"
+    }
+  ],
+  "languages": [
+    {
+      "level": "Native",
+      "name": "Indonesian"
+    },
+    {
+      "level": "C1 Advanced (EF SET 66/100)",
+      "name": "English"
+    },
+    {
+      "level": "HSK 2, preparing HSK 3",
+      "name": "Mandarin"
+    },
+    {
+      "level": "Basic program completed, 92/100",
+      "name": "Japanese"
+    }
+  ],
+  "profile": {
+    "email": "revoalrasyid@gmail.com",
+    "github": "https://github.com/graenvao",
+    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Built PlantDoc AI (92.14% accuracy) & BioPrep Validator | Python • Streamlit • PyTorch | Plant Science & Bioimaging",
+    "linkedin": "https://www.linkedin.com/in/revo-alrasyid-b00095369/",
+    "location": "Dalian, China",
+    "name": "Muhammad Revo Akbar Alrasyid",
+    "shortName": "Revo",
+    "summary": "Bioengineering student at Dalian University of Technology interested in sustainability, innovation, plant science, and bioimaging. Builds public, verifiable tools at the intersection of biology and software."
+  },
+  "projects": [
+    {
+      "demo": "https://graenvao-plantdoc-ai.streamlit.app/",
+      "description": "Plant leaf disease detection, lesion segmentation, and severity scoring. ResNet18 transfer learning on PlantVillage (38 classes), 92.14% accuracy on the full 10,948-image test set, with treatment guidance including organic options.",
+      "name": "PlantDoc AI",
+      "repo": "https://github.com/graenvao/plantdoc-ai",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Streamlit",
+        "OpenCV"
+      ]
+    },
+    {
+      "demo": "https://sulrr6ewwsnhffusbpqvr8.streamlit.app/",
+      "description": "Wet-Lab Calculator & Chemical Safety Protocol Checker: molarity/dilution calculator, buffer and media recipe builder, and rule-based protocol safety validator over 35 reagents and 30 safety rules.",
+      "name": "BioPrep Validator",
+      "repo": "https://github.com/graenvao/bioprep-validator",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "pytest"
+      ]
+    },
+    {
+      "description": "3D U-Net (MONAI/PyTorch) segmentation on BraTS 2020 with a Streamlit viewer; whole-tumor validation Dice 0.87 on held-out case 369.",
+      "name": "3D Brain Tumor Segmentation",
+      "repo": "https://github.com/graenvao/3d-brain-tumor-segmentation",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "MONAI",
+        "Streamlit"
+      ]
+    },
+    {
+      "demo": "https://automated-cell-counter-graenvao.streamlit.app/",
+      "description": "Segments and counts cell nuclei in fluorescence microscopy images (BBBC039) with OpenCV and scikit-image.",
+      "name": "Automated Cell Counter",
+      "repo": "https://github.com/graenvao/automated-cell-counter",
+      "stack": [
+        "Python",
+        "OpenCV",
+        "scikit-image",
+        "Streamlit"
+      ]
+    },
+    {
+      "demo": "https://retina-vessel-segmentation-graenvao.streamlit.app/",
+      "description": "U-Net retinal vessel segmentation on the DRIVE dataset with a Streamlit app.",
+      "name": "Retina Vessel Segmentation",
+      "repo": "https://github.com/graenvao/retina-vessel-segmentation",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Streamlit"
+      ]
+    }
+  ],
+  "skills": [
+    "Python",
+    "PyTorch",
+    "Streamlit",
+    "Computer Vision",
+    "Deep Learning",
+    "Machine Learning",
+    "Image Segmentation",
+    "Image Classification",
+    "Transfer Learning",
+    "Medical Imaging",
+    "Image Processing",
+    "OpenCV",
+    "pytest",
+    "Git",
+    "GitHub",
+    "Laravel",
+    "Figma",
+    "WordPress",
+    "C++",
+    "Project Management",
+    "Science Communication",
+    "Content Creation",
+    "Video Production",
+    "Public Speaking",
+    "Leadership",
+    "Teamwork"
+  ],
+  "sources": [
+    "CV: workspace/user/files/FInals__Resume_Revo.pdf",
+    "GitHub: github.com/graenvao (verified via connector 2026-12-09)",
+    "LinkedIn: linkedin.com/in/revo-alrasyid-b00095369 (profile state verified 2026-12-08)"
+  ]
+}
