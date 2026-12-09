@@ -4,6 +4,7 @@ import ThemeToggle from "@/components/ThemeToggle";
 import { fetchLiveRepos } from "@/lib/github";
 import { bioprepImage, bioprepValidatorImage } from "@/lib/bioprep-image";
 import { primerlabImage } from "@/lib/primerlab-image";
+import { celltrackImage } from "@/lib/celltrack-image";
 import {
   awards,
   education,
@@ -85,6 +86,11 @@ const projectNotes: Record<
   string,
   { field: string; metric: string; metricLabel: string }
 > = {
+  "CellTrack AI": {
+    field: "Bioimaging",
+    metric: "0.905",
+    metricLabel: "link F1 on held-out CTC HeLa sequence 02",
+  },
   PrimerLab: {
     field: "Bioinformatics",
     metric: "73",
@@ -118,6 +124,15 @@ const projectNotes: Record<
 };
 
 function ProjectVisual({ name }: { name: string }) {
+  if (name === "CellTrack AI") {
+    return (
+      <div className="frame frame-shot">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={celltrackImage} alt="CellTrack AI synthetic demo overlay with tracked nuclei, track IDs, and motion trails" loading="lazy" />
+        <span className="frame-tag">Synthetic demo, tracked nuclei</span>
+      </div>
+    );
+  }
   if (name === "PrimerLab") {
     return (
       <div className="frame frame-shot">
@@ -197,6 +212,7 @@ const capabilities: { title: string; items: string[] }[] = [
       "Computer Vision",
       "Deep Learning",
       "Image Segmentation",
+      "Cell Tracking",
       "Image Classification",
       "Transfer Learning",
       "Medical Imaging",
@@ -304,9 +320,9 @@ export default async function Home() {
             <ul className="hero-stats hero-fade">
               <li>
                 <strong>
-                  <span data-count="6">0</span>
+                  <span data-count="7">0</span>
                 </strong>
-                <span>public projects, five with live demos</span>
+                <span>public projects, six with live demos</span>
               </li>
               <li>
                 <strong>
@@ -336,7 +352,7 @@ export default async function Home() {
           <section id="work" className="section">
             <SectionHead index="01" label="Selected work" title="Work first." />
             <p className="section-note" data-fade>
-              Six public builds across applied AI, imaging, bioinformatics,
+              Seven public builds across applied AI, imaging, bioinformatics,
               and research software.{" "}
               {liveRepos
                 ? "Repository details refresh from the GitHub API."

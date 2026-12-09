@@ -96,7 +96,7 @@
   "profile": {
     "email": "revoalrasyid@gmail.com",
     "github": "https://github.com/graenvao",
-    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Built PrimerLab, PlantDoc AI (92.14% accuracy) & BioPrep Validator | Python, Streamlit, PyTorch",
+    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Built CellTrack AI, PrimerLab & PlantDoc AI (92.14% accuracy) | Python, Streamlit, PyTorch",
     "linkedin": "https://www.linkedin.com/in/revo-alrasyid-b00095369/",
     "location": "Dalian, China",
     "name": "Muhammad Revo Akbar Alrasyid",
@@ -104,6 +104,19 @@
     "summary": "Bioengineering student at Dalian University of Technology interested in sustainability, innovation, plant science, and bioimaging. Builds public, verifiable tools at the intersection of biology and software."
   },
   "projects": [
+    {
+      "demo": "https://graenvao-celltrack-ai.streamlit.app/",
+      "description": "Time-lapse cell tracking for fluorescence nuclei: segmentation in every frame, identity tracking with gap closing, division lineage, and motility analysis. Classical computer vision plus assignment tracking, not a neural network. On CTC HeLa sequence 02, held out from tuning, link F1 was 0.905 and division F1 was 0.648.",
+      "name": "CellTrack AI",
+      "repo": "https://github.com/graenvao/celltrack-ai",
+      "stack": [
+        "Python",
+        "scikit-image",
+        "SciPy",
+        "Streamlit",
+        "Plotly"
+      ]
+    },
     {
       "demo": "https://graenvao-primerlab.streamlit.app/",
       "description": "CRISPR guide and PCR primer design from a DNA sequence. Finds SpCas9 candidates on both strands, scans your reference for near-match sites up to 3 mismatches, and designs primer pairs, with every 100-point score broken into visible components instead of a black box.",
@@ -182,6 +195,7 @@
     "Deep Learning",
     "Machine Learning",
     "Image Segmentation",
+    "Cell Tracking",
     "Image Classification",
     "Transfer Learning",
     "Medical Imaging",
@@ -208,6 +222,7 @@
     "CV: workspace/user/files/FInals__Resume_Revo.pdf",
     "GitHub: github.com/graenvao (verified via connector 2026-12-09)",
     "LinkedIn: linkedin.com/in/revo-alrasyid-b00095369 (profile state verified 2026-12-08)",
-    "PrimerLab (github.com/graenvao/primerlab, live demo verified 2026-12-09) and Blue Ocean Student Ambassador acceptance email 2026-12-09"
+    "PrimerLab (github.com/graenvao/primerlab, live demo verified 2026-12-09) and Blue Ocean Student Ambassador acceptance email 2026-12-09",
+    "CellTrack AI (github.com/graenvao/celltrack-ai, live demo verified 2026-12-10)"
   ]
 }
