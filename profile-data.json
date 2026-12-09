@@ -15,7 +15,7 @@
     "DUT-BGI Scholarship, Dalian University of Technology",
     "Jababeka Scholarship, President University (2025/2026)"
   ],
-  "compiled": "2026-12-09",
+  "compiled": "2026-12-10",
   "education": [
     {
       "degree": "Bachelor of Bioengineering",
@@ -39,6 +39,11 @@
     }
   ],
   "experience": [
+    {
+      "org": "Blue Ocean Student Entrepreneur Competition",
+      "period": "Dec 2026 - Present",
+      "role": "Student Ambassador"
+    },
     {
       "org": "PPI Tiongkok Shenyang",
       "period": "Dec 2026 - Present",
@@ -91,7 +96,7 @@
   "profile": {
     "email": "revoalrasyid@gmail.com",
     "github": "https://github.com/graenvao",
-    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Built PlantDoc AI (92.14% accuracy) & BioPrep Validator | Python • Streamlit • PyTorch | Plant Science & Bioimaging",
+    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Built PrimerLab, PlantDoc AI (92.14% accuracy) & BioPrep Validator | Python, Streamlit, PyTorch",
     "linkedin": "https://www.linkedin.com/in/revo-alrasyid-b00095369/",
     "location": "Dalian, China",
     "name": "Muhammad Revo Akbar Alrasyid",
@@ -99,6 +104,18 @@
     "summary": "Bioengineering student at Dalian University of Technology interested in sustainability, innovation, plant science, and bioimaging. Builds public, verifiable tools at the intersection of biology and software."
   },
   "projects": [
+    {
+      "demo": "https://graenvao-primerlab.streamlit.app/",
+      "description": "CRISPR guide and PCR primer design from a DNA sequence. Finds SpCas9 candidates on both strands, scans your reference for near-match sites up to 3 mismatches, and designs primer pairs, with every 100-point score broken into visible components instead of a black box.",
+      "name": "PrimerLab",
+      "repo": "https://github.com/graenvao/primerlab",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Plotly",
+        "pytest"
+      ]
+    },
     {
       "demo": "https://graenvao-plantdoc-ai.streamlit.app/",
       "description": "Plant leaf disease detection, lesion segmentation, and severity scoring. ResNet18 transfer learning on PlantVillage (38 classes), 92.14% accuracy on the full 10,948-image test set, with treatment guidance including organic options.",
@@ -170,6 +187,8 @@
     "Medical Imaging",
     "Image Processing",
     "OpenCV",
+    "Plotly",
+    "Bioinformatics",
     "pytest",
     "Git",
     "GitHub",
@@ -188,6 +207,7 @@
   "sources": [
     "CV: workspace/user/files/FInals__Resume_Revo.pdf",
     "GitHub: github.com/graenvao (verified via connector 2026-12-09)",
-    "LinkedIn: linkedin.com/in/revo-alrasyid-b00095369 (profile state verified 2026-12-08)"
+    "LinkedIn: linkedin.com/in/revo-alrasyid-b00095369 (profile state verified 2026-12-08)",
+    "PrimerLab (github.com/graenvao/primerlab, live demo verified 2026-12-09) and Blue Ocean Student Ambassador acceptance email 2026-12-09"
   ]
 }

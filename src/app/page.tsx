@@ -3,6 +3,7 @@ import ScrollExperience from "@/components/ScrollExperience";
 import ThemeToggle from "@/components/ThemeToggle";
 import { fetchLiveRepos } from "@/lib/github";
 import { bioprepImage, bioprepValidatorImage } from "@/lib/bioprep-image";
+import { primerlabImage } from "@/lib/primerlab-image";
 import {
   awards,
   education,
@@ -84,6 +85,11 @@ const projectNotes: Record<
   string,
   { field: string; metric: string; metricLabel: string }
 > = {
+  PrimerLab: {
+    field: "Bioinformatics",
+    metric: "73",
+    metricLabel: "guides found on the 720 bp synthetic demo",
+  },
   "PlantDoc AI": {
     field: "Applied AI",
     metric: "92.14%",
@@ -112,6 +118,15 @@ const projectNotes: Record<
 };
 
 function ProjectVisual({ name }: { name: string }) {
+  if (name === "PrimerLab") {
+    return (
+      <div className="frame frame-shot">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={primerlabImage} alt="PrimerLab guide map showing top CRISPR guide candidates on both strands of the demo sequence" loading="lazy" />
+        <span className="frame-tag">Guide map, both strands</span>
+      </div>
+    );
+  }
   if (name === "PlantDoc AI") {
     return (
       <div className="frame">
@@ -185,12 +200,13 @@ const capabilities: { title: string; items: string[] }[] = [
       "Image Classification",
       "Transfer Learning",
       "Medical Imaging",
+      "Bioinformatics",
       "OpenCV",
     ],
   },
   {
     title: "Software",
-    items: ["Python", "Streamlit", "pytest", "Git", "GitHub", "Laravel", "C++", "WordPress"],
+    items: ["Python", "Streamlit", "Plotly", "pytest", "Git", "GitHub", "Laravel", "C++", "WordPress"],
   },
   {
     title: "Design and communication",
@@ -284,9 +300,9 @@ export default async function Home() {
             <ul className="hero-stats hero-fade">
               <li>
                 <strong>
-                  <span data-count="5">0</span>
+                  <span data-count="6">0</span>
                 </strong>
-                <span>public projects with live demos</span>
+                <span>public projects, five with live demos</span>
               </li>
               <li>
                 <strong>
@@ -316,8 +332,8 @@ export default async function Home() {
           <section id="work" className="section">
             <SectionHead index="01" label="Selected work" title="Work first." />
             <p className="section-note" data-fade>
-              Five public builds across applied AI, imaging, and research
-              software.{" "}
+              Six public builds across applied AI, imaging, bioinformatics,
+              and research software.{" "}
               {liveRepos
                 ? "Repository details refresh from the GitHub API."
                 : "Showing curated data while the GitHub API rests."}
@@ -384,9 +400,11 @@ export default async function Home() {
                 makes research usable by other people.
               </p>
               <p>
-                Outside the classroom I lead public image work for the
-                Rotaract Club of Dalian, contribute to PPI Tiongkok
-                Shenyang, and have run creative training, store
+                Outside the classroom I am a Blue Ocean Student
+                Ambassador promoting its student entrepreneur competition
+                to Indonesian high school students, I lead public image
+                work for the Rotaract Club of Dalian, contribute to PPI
+                Tiongkok Shenyang, and have run creative training, store
                 operations, and project management. I care about honest
                 measurement: when a validation number came from a capped
                 subset, I reran it on the full test set and published
