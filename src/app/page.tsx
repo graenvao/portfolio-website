@@ -283,6 +283,10 @@ export default async function Home() {
                 <dt>Recognition</dt>
                 <dd>DUT-BGI Scholarship recipient</dd>
               </div>
+              <div>
+                <dt>Ambassador</dt>
+                <dd>Blue Ocean Student Ambassador</dd>
+              </div>
             </dl>
 
             <div className="hero-links hero-fade">
