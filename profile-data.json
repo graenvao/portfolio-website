@@ -15,7 +15,7 @@
     "DUT-BGI Scholarship, Dalian University of Technology",
     "Jababeka Scholarship, President University (2025/2026)"
   ],
-  "compiled": "2026-12-10",
+  "compiled": "2026-12-15",
   "education": [
     {
       "degree": "Bachelor of Bioengineering",
@@ -39,6 +39,11 @@
     }
   ],
   "experience": [
+    {
+      "org": "Chinese Language Institute (CLI)",
+      "period": "Dec 2026 - Present",
+      "role": "Campus Ambassador"
+    },
     {
       "org": "Blue Ocean Student Entrepreneur Competition",
       "period": "Dec 2026 - Present",
@@ -96,7 +101,7 @@
   "profile": {
     "email": "revoalrasyid@gmail.com",
     "github": "https://github.com/graenvao",
-    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Built CellTrack AI, PrimerLab & PlantDoc AI (92.14% accuracy) | Python, Streamlit, PyTorch",
+    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Blue Ocean & CLI Campus Ambassador | Built CellTrack AI, PrimerLab & PlantDoc AI | Python • PyTorch • Streamlit",
     "linkedin": "https://www.linkedin.com/in/revo-alrasyid-b00095369/",
     "location": "Dalian, China",
     "name": "Muhammad Revo Akbar Alrasyid",
@@ -223,6 +228,7 @@
     "GitHub: github.com/graenvao (verified via connector 2026-12-09)",
     "LinkedIn: linkedin.com/in/revo-alrasyid-b00095369 (profile state verified 2026-12-08)",
     "PrimerLab (github.com/graenvao/primerlab, live demo verified 2026-12-09) and Blue Ocean Student Ambassador acceptance email 2026-12-09",
-    "CellTrack AI (github.com/graenvao/celltrack-ai, live demo verified 2026-12-10)"
+    "CellTrack AI (github.com/graenvao/celltrack-ai, live demo verified 2026-12-10)",
+    "CLI Campus Ambassador acceptance email from Tania Yeromiyan 2026-12-14"
   ]
 }

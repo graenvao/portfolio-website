@@ -301,7 +301,7 @@ export default async function Home() {
               </div>
               <div>
                 <dt>Ambassador</dt>
-                <dd>Blue Ocean Student Ambassador</dd>
+                <dd>Blue Ocean Student Ambassador, CLI Campus Ambassador</dd>
               </div>
             </dl>
 
@@ -422,7 +422,9 @@ export default async function Home() {
               <p>
                 Outside the classroom I am a Blue Ocean Student
                 Ambassador promoting its student entrepreneur competition
-                to Indonesian high school students, I lead public image
+                to Indonesian high school students and a CLI Campus
+                Ambassador introducing students to studying Chinese and
+                study abroad in China, I lead public image
                 work for the Rotaract Club of Dalian, contribute to PPI
                 Tiongkok Shenyang, and have run creative training, store
                 operations, and project management. I care about honest
