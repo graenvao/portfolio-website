@@ -94,3 +94,12 @@ src/
     github.ts              # Server-side GitHub API fetch with fallback
     auth.ts                # Admin password + cookie session helpers
 ```
+
+## Design (2026-12-16)
+
+The approved Particles design (GSAP + ScrollTrigger + Motion + Lenis, particle
+DNA helix) is served at `/` via a `beforeFiles` rewrite to
+`public/portfolio.html`, a single self-contained HTML file. `/dashboard` and
+`/api/*` remain Next.js routes. `profile-data.json` stays the content source
+for future auto-updates; when content changes, regenerate `public/portfolio.html`
+from it so the design and data stay in sync.
