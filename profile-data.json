@@ -15,7 +15,7 @@
     "DUT-BGI Scholarship, Dalian University of Technology",
     "Jababeka Scholarship, President University (2025/2026)"
   ],
-  "compiled": "2026-12-15",
+  "compiled": "2026-12-16",
   "education": [
     {
       "degree": "Bachelor of Bioengineering",
@@ -39,6 +39,13 @@
     }
   ],
   "experience": [
+    {
+      "org": "Project One Health",
+      "period": "Dec 2026 - Present",
+      "role": "Student Ambassador (2027 programme)",
+      "place": "Dalian, China (Remote)",
+      "description": "Promoting One Health among DUT and Indonesian student communities through bilingual science content, campus discussions, and outreach connecting human, animal, and environmental health."
+    },
     {
       "org": "Chinese Language Institute (CLI)",
       "period": "Dec 2026 - Present",
@@ -101,7 +108,7 @@
   "profile": {
     "email": "revoalrasyid@gmail.com",
     "github": "https://github.com/graenvao",
-    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Blue Ocean & CLI Campus Ambassador | Built CellTrack AI, PrimerLab & PlantDoc AI | Python • PyTorch • Streamlit",
+    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Blue Ocean, CLI & Project One Health Student Ambassador | Built CellTrack AI, PrimerLab & PlantDoc AI | Python • PyTorch • Streamlit",
     "linkedin": "https://www.linkedin.com/in/revo-alrasyid-b00095369/",
     "location": "Dalian, China",
     "name": "Muhammad Revo Akbar Alrasyid",
@@ -229,6 +236,7 @@
     "LinkedIn: linkedin.com/in/revo-alrasyid-b00095369 (profile state verified 2026-12-08)",
     "PrimerLab (github.com/graenvao/primerlab, live demo verified 2026-12-09) and Blue Ocean Student Ambassador acceptance email 2026-12-09",
     "CellTrack AI (github.com/graenvao/celltrack-ai, live demo verified 2026-12-10)",
-    "CLI Campus Ambassador acceptance email from Tania Yeromiyan 2026-12-14"
+    "CLI Campus Ambassador acceptance email from Tania Yeromiyan 2026-12-14",
+    "Project One Health Student Ambassador 2027 selection confirmed 2026-12-16"
   ]
 }
