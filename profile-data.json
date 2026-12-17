@@ -15,7 +15,7 @@
     "DUT-BGI Scholarship, Dalian University of Technology",
     "Jababeka Scholarship, President University (2025/2026)"
   ],
-  "compiled": "2026-12-16",
+  "compiled": "2026-12-17",
   "education": [
     {
       "degree": "Bachelor of Bioengineering",
@@ -40,11 +40,18 @@
   ],
   "experience": [
     {
+      "description": "Student Campus Ambassador at Dalian University of Technology, term 16 Dec 2026 to 16 Dec 2027.",
+      "org": "World Assessment Council (WAC)",
+      "period": "Dec 2026 - Present",
+      "place": "Dalian, China (Remote)",
+      "role": "Student Campus Ambassador"
+    },
+    {
+      "description": "Promoting One Health among DUT and Indonesian student communities through bilingual science content, campus discussions, and outreach connecting human, animal, and environmental health.",
       "org": "Project One Health",
       "period": "Dec 2026 - Present",
-      "role": "Student Ambassador (2027 programme)",
       "place": "Dalian, China (Remote)",
-      "description": "Promoting One Health among DUT and Indonesian student communities through bilingual science content, campus discussions, and outreach connecting human, animal, and environmental health."
+      "role": "Student Ambassador (2027 programme)"
     },
     {
       "org": "Chinese Language Institute (CLI)",
@@ -108,7 +115,7 @@
   "profile": {
     "email": "revoalrasyid@gmail.com",
     "github": "https://github.com/graenvao",
-    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Blue Ocean, CLI & Project One Health Student Ambassador | Built CellTrack AI, PrimerLab & PlantDoc AI | Python • PyTorch • Streamlit",
+    "headline": "Bioengineering Student at DUT | DUT-BGI Scholarship Recipient | Blue Ocean, CLI, One Health & WAC Ambassador | Built CellTrack AI, PrimerLab & PlantDoc AI | Python • PyTorch • Streamlit",
     "linkedin": "https://www.linkedin.com/in/revo-alrasyid-b00095369/",
     "location": "Dalian, China",
     "name": "Muhammad Revo Akbar Alrasyid",
@@ -237,6 +244,7 @@
     "PrimerLab (github.com/graenvao/primerlab, live demo verified 2026-12-09) and Blue Ocean Student Ambassador acceptance email 2026-12-09",
     "CellTrack AI (github.com/graenvao/celltrack-ai, live demo verified 2026-12-10)",
     "CLI Campus Ambassador acceptance email from Tania Yeromiyan 2026-12-14",
-    "Project One Health Student Ambassador 2027 selection confirmed 2026-12-16"
+    "Project One Health Student Ambassador 2027 selection confirmed 2026-12-16",
+    "World Assessment Council Student Campus Ambassador appointment email from Michelle Liu 2026-12-17, term 16 Dec 2026 to 16 Dec 2027; role added to LinkedIn and verified 2026-12-17"
   ]
 }
