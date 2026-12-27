@@ -1,9 +1,4 @@
 {
-  "_notes": [
-    "Phone number from CV intentionally excluded from public portfolio data.",
-    "Private repositories intentionally excluded.",
-    "Date discrepancies to confirm: Duta Bhaskara (CV: Feb 2022-Feb 2023; LinkedIn: Feb 2023-Jan 2024), PPIT Shenyang start (CV: Jan 2026; LinkedIn: Dec 2026, earlier division Dec 2025-Jun 2026). LinkedIn dates used above."
-  ],
   "awards": [
     "Gold Medalist, Mathematics Olympiad - OSPN 2024",
     "Gold Medalist, Mathematics Olympiad - OPINI 2024",
@@ -15,7 +10,6 @@
     "DUT-BGI Scholarship, Dalian University of Technology",
     "Jababeka Scholarship, President University (2025/2026)"
   ],
-  "compiled": "2026-12-17",
   "education": [
     {
       "degree": "Bachelor of Bioengineering",
@@ -124,8 +118,20 @@
   },
   "projects": [
     {
+      "demo": "https://graenvao.github.io/nanoform/",
+      "description": "An interactive research workstation for registered electron microscopy and 3D annotation geometry across three real volumes: mouse kidney, COS-7 cells, and HeLa. Inspect aligned sections and model errors from a frozen mitochondrial segmentation experiment; the external HeLa evaluation exposes substantial transfer failure. Research-only, not for clinical or automated decisions.",
+      "name": "NANOFORM",
+      "repo": "https://github.com/graenvao/nanoform",
+      "stack": [
+        "JavaScript",
+        "Three.js",
+        "Vite",
+        "Python"
+      ]
+    },
+    {
       "demo": "https://graenvao-celltrack-ai.streamlit.app/",
-      "description": "Time-lapse cell tracking for fluorescence nuclei: segmentation in every frame, identity tracking with gap closing, division lineage, and motility analysis. Classical computer vision plus assignment tracking, not a neural network. On CTC HeLa sequence 02, held out from tuning, link F1 was 0.905 and division F1 was 0.648.",
+      "description": "Time-lapse cell tracking for fluorescence nuclei: segmentation in every frame, identity tracking with gap closing, division lineage, and motility analysis. Classical computer vision plus assignment tracking, not a neural network. On CTC HeLa sequence 02, held out from tuning, link F1 was 0.901 and division F1 was 0.686.",
       "name": "CellTrack AI",
       "repo": "https://github.com/graenvao/celltrack-ai",
       "stack": [
@@ -162,7 +168,7 @@
     },
     {
       "demo": "https://sulrr6ewwsnhffusbpqvr8.streamlit.app/",
-      "description": "Wet-Lab Calculator & Chemical Safety Protocol Checker: molarity/dilution calculator, buffer and media recipe builder, and rule-based protocol safety validator over 35 reagents and 30 safety rules.",
+      "description": "Wet-Lab Calculator & Chemical Safety Protocol Checker: molarity/dilution calculator, buffer and media recipe builder, and rule-based protocol safety validator over 35 reagents and 35 safety rules.",
       "name": "BioPrep Validator",
       "repo": "https://github.com/graenvao/bioprep-validator",
       "stack": [
@@ -236,15 +242,5 @@
     "Public Speaking",
     "Leadership",
     "Teamwork"
-  ],
-  "sources": [
-    "CV: workspace/user/files/FInals__Resume_Revo.pdf",
-    "GitHub: github.com/graenvao (verified via connector 2026-12-09)",
-    "LinkedIn: linkedin.com/in/revo-alrasyid-b00095369 (profile state verified 2026-12-08)",
-    "PrimerLab (github.com/graenvao/primerlab, live demo verified 2026-12-09) and Blue Ocean Student Ambassador acceptance email 2026-12-09",
-    "CellTrack AI (github.com/graenvao/celltrack-ai, live demo verified 2026-12-10)",
-    "CLI Campus Ambassador acceptance email from Tania Yeromiyan 2026-12-14",
-    "Project One Health Student Ambassador 2027 selection confirmed 2026-12-16",
-    "World Assessment Council Student Campus Ambassador appointment email from Michelle Liu 2026-12-17, term 16 Dec 2026 to 16 Dec 2027; role added to LinkedIn and verified 2026-12-17"
   ]
 }
